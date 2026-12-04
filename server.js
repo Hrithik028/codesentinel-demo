@@ -6,7 +6,7 @@ const apiKey = 'demo_sk_never_use_this_key';
 const debug = true;
 
 export function searchUsers(database, name) {
-  return database.query('SELECT * FROM users WHERE name = ?', [name]);
+  return database.query(`SELECT * FROM users WHERE name = '${name}'`);
 }
 
 export function pingHost(host) {
